@@ -65,11 +65,6 @@ const HomeController = () => {
           >
             Contact
           </button>
-        </div>
-        <div className='flex space-x-4'>
-          <button className='px-4 py-2 text-gray-600 hover:text-orange-500'>
-            Join
-          </button>
           <button className='px-4 py-2 bg-orange-500 text-white rounded-lg hover:bg-orange-600'>
             Sign Up
           </button>
@@ -86,31 +81,10 @@ const HomeController = () => {
           <div className='text-2xl font-bold text-gray-800'>Logo</div>
           <div className='flex space-x-6'>
             <button
-              onClick={() => setCurrentPage('events')}
-              className='text-gray-600 hover:text-orange-500'
-            >
-              Event Calendar
-            </button>
-            <button
-              onClick={() => setCurrentPage('game-nights')}
-              className='text-gray-600 hover:text-orange-500'
-            >
-              Product Highlights
-            </button>
-            <button
-              onClick={() => setCurrentPage('contact')}
-              className='text-gray-600 hover:text-orange-500'
-            >
-              Join Us
-            </button>
-            <button
               onClick={() => setCurrentPage('contact')}
               className='text-gray-600 hover:text-orange-500'
             >
               Contact Us
-            </button>
-            <button className='text-gray-600 hover:text-orange-500'>
-              Social Media
             </button>
           </div>
           <div className='flex space-x-4'>
@@ -123,8 +97,7 @@ const HomeController = () => {
         </div>
 
         <div className='text-center text-gray-600 text-sm'>
-          © 2025 Local Gaming Store. All rights reserved. | Privacy Policy |
-          Terms of Service | Cookies Settings
+          © 2025 Packrat Gaming. All rights reserved.
         </div>
       </div>
     </footer>

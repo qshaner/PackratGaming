@@ -54,6 +54,43 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+.af-bg-dark-transparent {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.af-height-90 {
+  max-height: 90vh;
+  overflow: hidden;
+}
+
+.af-max-width {
+  max-width: 1300px;
+}
+
+.CarouselItemContainer {
+  object-fit: cover;
+}
+
+.CarouselCaption {
+  position: absolute;
+  right: 15%;
+  bottom: 5rem;
+  left: 15%;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  color: #fff;
+  text-align: center;
+}
+
+.carousel-indicators {
+  margin-bottom: 0;
+}
+
+.CarouselItem {
+  height: 600px;
+  object-fit: contain;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
